@@ -1,0 +1,4 @@
+<sg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" fill="#336699" rx="20"/>
+  <text x="64" y="78" font-size="56" fill="#fff" text-anchor="middle">师</text>
+</sg>
